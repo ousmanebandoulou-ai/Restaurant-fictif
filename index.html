@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Meta tags pour la compatibilité et le SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boutique en ligne - Découvrez notre collection de produits de qualité">
+    <title>Boutique en Ligne - Page d'Atterrissage</title>
+    
+    <!-- Bootstrap CSS pour améliorer la réactivité et le style -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Lien vers le fichier CSS externe -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         EN-TÊTE (HEADER)
+         ============================================ -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo de la boutique -->
+            <a href="#accueil" class="logo">🛍️ Ma Boutique</a>
+            
+            <!-- Menu de navigation -->
+            <nav class="main-nav">
+                <button class="menu-toggle d-md-none" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                    <li><a href="#produits" class="nav-link">Produits</a></li>
+                    <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Icône du panier avec compteur -->
+            <div class="cart-icon" id="cartIcon">
+                🛒
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         SECTION HERO (Bannière principale)
+         ============================================ -->
+    <section class="hero-section" id="accueil">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue dans Notre Boutique</h1>
+            <p class="hero-description">
+                Découvrez notre collection exclusive de produits de qualité. 
+                Livraison rapide et service client exceptionnel.
+            </p>
+            <a href="#produits" class="cta-button btn btn-light btn-lg">Découvrir les Produits</a>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION PRODUITS
+         ============================================ -->
+    <section class="products-section" id="produits">
+        <div class="container">
+            <h2 class="section-title">Nos Produits Populaires</h2>
+            
+            <!-- Grille de produits responsive avec Bootstrap -->
+            <div class="row g-4 products-grid">
+                <!-- Produit 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/667eea/ffffff?text=Smartphone" 
+                                 alt="Smartphone Premium" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Smartphone Premium</h3>
+                            <p class="product-description">
+                                Smartphone dernière génération avec écran OLED et appareil photo professionnel. 
+                                Performance exceptionnelle et design élégant.
+                            </p>
+                            <div class="product-price">599,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/764ba2/ffffff?text=Ordinateur" 
+                                 alt="Ordinateur Portable" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Ordinateur Portable</h3>
+                            <p class="product-description">
+                                Laptop haute performance parfait pour le travail et les loisirs. 
+                                Processeur rapide et écran haute résolution.
+                            </p>
+                            <div class="product-price">899,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/667eea/ffffff?text=Ecouteurs" 
+                                 alt="Écouteurs Sans Fil" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Écouteurs Sans Fil</h3>
+                            <p class="product-description">
+                                Écouteurs Bluetooth avec réduction de bruit active et autonomie de 30h. 
+                                Son haute fidélité pour une expérience audio exceptionnelle.
+                            </p>
+                            <div class="product-price">199,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/764ba2/ffffff?text=Montre" 
+                                 alt="Montre Connectée" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Montre Connectée</h3>
+                            <p class="product-description">
+                                Montre intelligente avec suivi de la santé et notifications. 
+                                Écran tactile et résistance à l'eau.
+                            </p>
+                            <div class="product-price">299,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 5 (Bonus) -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/667eea/ffffff?text=Appareil+Photo" 
+                                 alt="Appareil Photo" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Appareil Photo</h3>
+                            <p class="product-description">
+                                Appareil photo reflex numérique avec objectif professionnel. 
+                                Capteur haute résolution pour des photos exceptionnelles.
+                            </p>
+                            <div class="product-price">1 299,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 6 (Bonus) -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x250/764ba2/ffffff?text=Console" 
+                                 alt="Console de Jeu" 
+                                 class="img-fluid">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Console de Jeu</h3>
+                            <p class="product-description">
+                                Console de dernière génération avec manettes et jeux inclus. 
+                                Graphismes 4K et performance ultra-rapide.
+                            </p>
+                            <div class="product-price">499,99 €</div>
+                            <button class="btn btn-primary buy-now-btn w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PIED DE PAGE (FOOTER)
+         ============================================ -->
+    <footer class="main-footer" id="contact">
+        <div class="container">
+            <div class="row footer-content">
+                <!-- Section À propos -->
+                <div class="col-lg-3 col-md-6 col-sm-12 footer-section">
+                    <h3>À propos</h3>
+                    <p>
+                        Votre boutique en ligne de confiance depuis 2020. 
+                        Nous offrons les meilleurs produits avec un service client exceptionnel 
+                        et une garantie de satisfaction.
+                    </p>
+                </div>
+
+                <!-- Section Liens rapides -->
+                <div class="col-lg-3 col-md-6 col-sm-12 footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Produits</a></li>
+                        <li><a href="#a-propos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Section Contact -->
+                <div class="col-lg-3 col-md-6 col-sm-12 footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li>📧 contact@maboutique.fr</li>
+                        <li>📞 +33 1 23 45 67 89</li>
+                        <li>📍 123 Rue de la Mode, 75001 Paris</li>
+                    </ul>
+                </div>
+
+                <!-- Section Réseaux sociaux -->
+                <div class="col-lg-3 col-md-6 col-sm-12 footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-icon">📘</a>
+                        <a href="#" aria-label="Twitter" class="social-icon">🐦</a>
+                        <a href="#" aria-label="Instagram" class="social-icon">📷</a>
+                        <a href="#" aria-label="LinkedIn" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ma Boutique. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle (pour les fonctionnalités interactives) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script JavaScript personnalisé -->
+    <script src="script.js"></script>
+</body>
+</html>
